@@ -1,0 +1,7 @@
+rules:
+  - id: python-os-system-command
+    pattern: os.system(...)
+    message: "Dangerous use of os.system - possible command injection"
+    severity: ERROR
+    languages:
+      - python
